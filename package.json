@@ -8,7 +8,7 @@
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",
-    "build": "echo 'No build step required'"
+    "build": "npx puppeteer browsers install chrome"
   },
   "keywords": [
     "warmane",
