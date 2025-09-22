@@ -1,0 +1,31 @@
+{
+  "name": "warmane-scraper-render",
+  "version": "1.0.0",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.x"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "build": "echo 'No build step required'"
+  },
+  "keywords": [
+    "warmane",
+    "scraper",
+    "puppeteer",
+    "render"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Warmane character scraper optimized for Render free plan",
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "eslint": "^9.36.0",
+    "globals": "^16.4.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "puppeteer": "^24.22.0"
+  }
+}
